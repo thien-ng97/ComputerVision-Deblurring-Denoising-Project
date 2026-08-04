@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# regenerable side-by-side strips (biggest space win)
+deblurring/Combined/
+denoising/Combined/
+# LaTeX build junk
+*.aux
+*.log
+*.out
+*.synctex.gz
+# OS / Python
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
